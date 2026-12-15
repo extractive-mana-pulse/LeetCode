@@ -11,7 +11,9 @@ fun main() {
 }
 
 class Anagram {
-    // this is done for LinkedIn challenge C3. git via UI
+    // this is done for LinkedIn challenge C3. git via UI, was step 1
+    // this is done for LinkedIn challenge C3. git via UI, was step 2
+
     fun isAnagram(s: String, t: String): Int {
         if(t.length == s.length && t.lexicographic() == s.lexicographic()) {
             return 1
